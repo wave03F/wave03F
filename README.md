@@ -137,7 +137,7 @@
 ## `04 / RACE TELEMETRY`
 
 <div align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wave03F&theme=github_dark" alt="Wave03F GitHub statistics" />
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=wave03F&show_icons=true&rank_icon=github&bg_color=111111&title_color=FFDD00&text_color=F5F5F5&icon_color=E10600&border_color=E10600" alt="Wave03F GitHub statistics" />
   <img width="49%" src="https://streak-stats.demolab.com?user=wave03F&background=111111&border=E10600&stroke=777777&ring=E10600&fire=FFDD00&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFDD00&sideLabels=DDDDDD&dates=777777" alt="Wave03F contribution streak" />
   <br/><br/>
   <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=wave03F&bg_color=111111&color=FFFFFF&line=E10600&point=FFDD00&area=true&area_color=E10600&hide_border=true" alt="Wave03F contribution activity graph" />
