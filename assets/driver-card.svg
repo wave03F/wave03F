@@ -1,0 +1,48 @@
+<svg width="760" height="390" viewBox="0 0 760 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="760" y2="390" gradientUnits="userSpaceOnUse"><stop stop-color="#171717"/><stop offset="1" stop-color="#080808"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#FFFFFF" stroke-opacity=".025"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="758" height="388" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .scan { animation:scan 3.8s ease-in-out infinite; }.pulse { animation:pulse 1.8s ease-in-out infinite; }
+    .dash { stroke-dasharray:20 12; animation:dash 1.5s linear infinite; }
+    @keyframes scan { 0%{opacity:0;transform:translateX(-10px)} 15%,85%{opacity:.28} 100%{opacity:0;transform:translateX(760px)} }
+    @keyframes pulse { 0%,100%{opacity:.45} 50%{opacity:1} }
+    @keyframes dash { to{stroke-dashoffset:-64} }
+    @media (prefers-reduced-motion:reduce){.scan,.pulse,.dash{animation:none}}
+  </style>
+  <rect x="1" y="1" width="758" height="388" rx="18" fill="url(#cardBg)" stroke="#E10600" stroke-width="2"/>
+  <rect x="1" y="1" width="758" height="388" rx="18" fill="url(#grid)"/>
+  <g clip-path="url(#clip)"><rect class="scan" x="0" width="7" height="390" fill="#FFDD00"/></g>
+  <path d="M0 0H255L195 390H0V0Z" fill="#E10600"/>
+  <path d="M255 0H270L210 390H195L255 0Z" fill="#FFDD00"/>
+  <text x="34" y="48" fill="#FFFFFF" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="800" letter-spacing="3">PADDOCK ID</text>
+  <text x="25" y="218" fill="none" stroke="#FFFFFF" stroke-opacity=".8" stroke-width="3" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="154" font-style="italic" font-weight="900">03</text>
+  <text x="35" y="260" fill="#FFDD00" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="800" letter-spacing="3">WAVE03F</text>
+  <path class="dash" d="M35 285H180" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="35" y="322" fill="#FFFFFF" fill-opacity=".72" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="2">THAILAND · UTC+7</text>
+  <circle class="pulse" cx="42" cy="352" r="6" fill="#2FE36D"/>
+  <text x="57" y="357" fill="#FFFFFF" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="800" letter-spacing="2">OPEN TO WORK</text>
+  <g transform="translate(310 45)">
+    <text x="0" y="18" fill="#FFDD00" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="800" letter-spacing="3">DRIVER / DEVELOPER</text>
+    <text x="0" y="68" fill="#FFFFFF" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="34" font-weight="900">PHOLLAPHAT</text>
+    <text x="0" y="105" fill="#FFFFFF" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="34" font-weight="900">WONGSAWAT</text>
+    <text x="0" y="137" fill="#8B8B91" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="2">BACKEND · CLOUD · FULL-STACK</text>
+    <g transform="translate(0 170)">
+      <rect width="195" height="64" rx="8" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".12"/>
+      <text x="15" y="23" fill="#77777E" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="800" letter-spacing="2">PRIMARY SETUP</text>
+      <text x="15" y="46" fill="#FFFFFF" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="800">NESTJS + FASTAPI</text>
+    </g>
+    <g transform="translate(210 170)">
+      <rect width="195" height="64" rx="8" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".12"/>
+      <text x="15" y="23" fill="#77777E" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="800" letter-spacing="2">DATA SYSTEM</text>
+      <text x="15" y="46" fill="#FFFFFF" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="800">POSTGRESQL</text>
+    </g>
+    <g transform="translate(0 249)">
+      <rect width="405" height="64" rx="8" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".12"/>
+      <text x="15" y="23" fill="#77777E" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="800" letter-spacing="2">MISSION</text>
+      <text x="15" y="46" fill="#FFFFFF" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="800">BUILD RELIABLE SYSTEMS AT RACE PACE</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg width="1200" height="190" viewBox="0 0 1200 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="radioBg" x1="0" y1="0" x2="1200" y2="190" gradientUnits="userSpaceOnUse"><stop stop-color="#080808"/><stop offset=".5" stop-color="#171717"/><stop offset="1" stop-color="#080808"/></linearGradient><clipPath id="radioClip"><rect x="1" y="1" width="1198" height="188" rx="16"/></clipPath></defs>
+  <style>
+    .wave{stroke-dasharray:14 8;animation:wave 1.2s linear infinite}.scan{animation:scan 3.5s linear infinite}.live{animation:live 1.2s ease-in-out infinite}
+    @keyframes wave{to{stroke-dashoffset:-44}}@keyframes scan{0%{opacity:0;transform:translateX(-20px)}20%,80%{opacity:.25}100%{opacity:0;transform:translateX(1200px)}}@keyframes live{0%,100%{opacity:.35}50%{opacity:1}}
+    @media(prefers-reduced-motion:reduce){.wave,.scan,.live{animation:none}}
+  </style>
+  <rect x="1" y="1" width="1198" height="188" rx="16" fill="url(#radioBg)" stroke="#E10600" stroke-width="2"/>
+  <g clip-path="url(#radioClip)"><rect class="scan" width="8" height="190" fill="#FFDD00"/></g>
+  <path d="M0 0H250L205 190H0V0Z" fill="#E10600"/>
+  <path d="M250 0H265L220 190H205L250 0Z" fill="#FFDD00"/>
+  <circle class="live" cx="42" cy="43" r="7" fill="#FFFFFF"/>
+  <text x="60" y="48" fill="#FFFFFF" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="800" letter-spacing="2">TRANSMISSION LIVE</text>
+  <text x="35" y="111" fill="#FFFFFF" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="33" font-weight="900">BOX, BOX</text>
+  <text x="35" y="140" fill="#FFDD00" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="800" letter-spacing="3">CHANNEL 03F</text>
+  <g transform="translate(305 38)">
+    <text x="0" y="25" fill="#FFDD00" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="800" letter-spacing="3">OPEN CHANNEL</text>
+    <text x="0" y="66" fill="#FFFFFF" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="25" font-weight="900">LET'S BUILD SOMETHING FAST, RELIABLE,</text>
+    <text x="0" y="98" fill="#FFFFFF" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="25" font-weight="900">AND READY FOR PRODUCTION.</text>
+    <path class="wave" d="M0 126H45L56 110L69 140L82 118L94 134L109 104L124 142L138 121H830" stroke="#E10600" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+</svg>

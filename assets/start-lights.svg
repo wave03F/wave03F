@@ -1,0 +1,44 @@
+<svg width="1200" height="140" viewBox="0 0 1200 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1200" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090909"/><stop offset="0.5" stop-color="#181818"/><stop offset="1" stop-color="#090909"/>
+    </linearGradient>
+    <filter id="redGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .l1 { animation: l1 6s infinite; }.l2 { animation: l2 6s infinite; }.l3 { animation: l3 6s infinite; }
+    .l4 { animation: l4 6s infinite; }.l5 { animation: l5 6s infinite; }
+    .flow { stroke-dasharray:18 12; animation:flow 1.4s linear infinite; }
+    .out { animation:out 6s infinite; }
+    @keyframes l1 { 0%,9%,72%,100%{opacity:.08} 10%,71%{opacity:1} }
+    @keyframes l2 { 0%,19%,72%,100%{opacity:.08} 20%,71%{opacity:1} }
+    @keyframes l3 { 0%,29%,72%,100%{opacity:.08} 30%,71%{opacity:1} }
+    @keyframes l4 { 0%,39%,72%,100%{opacity:.08} 40%,71%{opacity:1} }
+    @keyframes l5 { 0%,49%,72%,100%{opacity:.08} 50%,71%{opacity:1} }
+    @keyframes out { 0%,71%{opacity:.25} 73%,96%{opacity:1} 100%{opacity:.25} }
+    @keyframes flow { to { stroke-dashoffset:-60 } }
+    @media (prefers-reduced-motion:reduce){.l1,.l2,.l3,.l4,.l5,.flow,.out{animation:none}.l1,.l2,.l3,.l4,.l5{opacity:1}}
+  </style>
+  <rect x="1" y="1" width="1198" height="138" rx="16" fill="url(#panel)" stroke="#303035" stroke-width="2"/>
+  <rect x="1" y="1" width="12" height="138" rx="6" fill="#E10600"/>
+  <path d="M14 1H58L17 139H1V55L14 1Z" fill="#E10600" fill-opacity=".28"/>
+  <text x="72" y="49" fill="#FFDD00" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="800" letter-spacing="3">START SEQUENCE</text>
+  <text x="72" y="86" fill="#FFFFFF" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="27" font-weight="900">RACE MODE</text>
+  <text x="72" y="111" fill="#777777" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="2">SESSION 03F · SYSTEM READY</text>
+  <g transform="translate(330 27)">
+    <rect width="510" height="86" rx="12" fill="#050505" stroke="#303035"/>
+    <g fill="#1D1D1F" stroke="#39393D" stroke-width="3">
+      <circle cx="55" cy="43" r="27"/><circle cx="155" cy="43" r="27"/><circle cx="255" cy="43" r="27"/><circle cx="355" cy="43" r="27"/><circle cx="455" cy="43" r="27"/>
+    </g>
+    <g fill="#FF160C" filter="url(#redGlow)">
+      <circle class="l1" cx="55" cy="43" r="18"/><circle class="l2" cx="155" cy="43" r="18"/><circle class="l3" cx="255" cy="43" r="18"/><circle class="l4" cx="355" cy="43" r="18"/><circle class="l5" cx="455" cy="43" r="18"/>
+    </g>
+  </g>
+  <g transform="translate(890 34)">
+    <text class="out" x="0" y="30" fill="#FFFFFF" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="28" font-weight="900" letter-spacing="2">LIGHTS OUT</text>
+    <text x="0" y="56" fill="#E10600" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="800" letter-spacing="3">BUILD · TEST · SHIP</text>
+    <path class="flow" d="M0 76H238" stroke="#FFDD00" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,73 @@
+<svg width="1200" height="450" viewBox="0 0 1200 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="setupBg" x1="0" y1="0" x2="1200" y2="450" gradientUnits="userSpaceOnUse"><stop stop-color="#090909"/><stop offset=".5" stop-color="#171717"/><stop offset="1" stop-color="#090909"/></linearGradient></defs>
+  <style>
+    .live { transform-box:fill-box;transform-origin:center;animation:live 1.8s ease-in-out infinite }.flow{stroke-dasharray:18 10;animation:flow 1.5s linear infinite}
+    @keyframes live{0%,100%{opacity:.4;transform:scale(.8)}50%{opacity:1;transform:scale(1.25)}}@keyframes flow{to{stroke-dashoffset:-56}}
+    @media(prefers-reduced-motion:reduce){.live,.flow{animation:none}}
+  </style>
+  <rect x="1" y="1" width="1198" height="448" rx="18" fill="url(#setupBg)" stroke="#303035" stroke-width="2"/>
+  <path class="flow" d="M300 225H900" stroke="#E10600" stroke-width="3"/>
+  <g transform="translate(20 20)">
+    <rect width="570" height="195" rx="13" fill="#111113" stroke="#E10600"/>
+    <rect width="9" height="195" rx="4" fill="#E10600"/>
+    <text x="28" y="35" fill="#FFDD00" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="800" letter-spacing="3">PU / 01</text>
+    <text x="28" y="70" fill="#FFFFFF" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="23" font-weight="900">POWER UNIT</text>
+    <text x="28" y="94" fill="#77777E" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="2">BACKEND SYSTEMS</text>
+    <g font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">
+      <rect x="28" y="116" width="100" height="29" rx="5" fill="#242427"/><text x="42" y="135">TYPESCRIPT</text>
+      <rect x="136" y="116" width="80" height="29" rx="5" fill="#242427"/><text x="151" y="135">NODE.JS</text>
+      <rect x="224" y="116" width="75" height="29" rx="5" fill="#E10600"/><text x="238" y="135">NESTJS</text>
+      <rect x="307" y="116" width="75" height="29" rx="5" fill="#242427"/><text x="321" y="135">PYTHON</text>
+      <rect x="390" y="116" width="76" height="29" rx="5" fill="#242427"/><text x="403" y="135">FASTAPI</text>
+      <rect x="474" y="116" width="70" height="29" rx="5" fill="#242427"/><text x="484" y="135">LARAVEL</text>
+    </g>
+    <circle class="live" cx="536" cy="35" r="5" fill="#2FE36D"/>
+  </g>
+  <g transform="translate(610 20)">
+    <rect width="570" height="195" rx="13" fill="#111113" stroke="#FFDD00"/>
+    <rect width="9" height="195" rx="4" fill="#FFDD00"/>
+    <text x="28" y="35" fill="#FFDD00" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="800" letter-spacing="3">AERO / 02</text>
+    <text x="28" y="70" fill="#FFFFFF" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="23" font-weight="900">AERO PACKAGE</text>
+    <text x="28" y="94" fill="#77777E" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="2">FRONTEND INTERFACE</text>
+    <g font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">
+      <rect x="28" y="116" width="78" height="29" rx="5" fill="#242427"/><text x="43" y="135">NEXT.JS</text>
+      <rect x="114" y="116" width="70" height="29" rx="5" fill="#E10600"/><text x="128" y="135">REACT</text>
+      <rect x="192" y="116" width="112" height="29" rx="5" fill="#242427"/><text x="205" y="135">TAILWIND CSS</text>
+      <rect x="312" y="116" width="66" height="29" rx="5" fill="#242427"/><text x="326" y="135">HTML5</text>
+      <rect x="386" y="116" width="60" height="29" rx="5" fill="#242427"/><text x="401" y="135">CSS3</text>
+    </g>
+    <circle class="live" cx="536" cy="35" r="5" fill="#2FE36D"/>
+  </g>
+  <g transform="translate(20 235)">
+    <rect width="570" height="195" rx="13" fill="#111113" stroke="#FFDD00"/>
+    <rect width="9" height="195" rx="4" fill="#FFDD00"/>
+    <text x="28" y="35" fill="#FFDD00" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="800" letter-spacing="3">DATA / 03</text>
+    <text x="28" y="70" fill="#FFFFFF" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="23" font-weight="900">TELEMETRY</text>
+    <text x="28" y="94" fill="#77777E" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="2">DATABASES AND STATE</text>
+    <g font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">
+      <rect x="28" y="116" width="108" height="29" rx="5" fill="#E10600"/><text x="41" y="135">POSTGRESQL</text>
+      <rect x="144" y="116" width="76" height="29" rx="5" fill="#242427"/><text x="158" y="135">POSTGIS</text>
+      <rect x="228" y="116" width="60" height="29" rx="5" fill="#242427"/><text x="241" y="135">REDIS</text>
+      <rect x="296" y="116" width="88" height="29" rx="5" fill="#242427"/><text x="309" y="135">MONGODB</text>
+      <rect x="392" y="116" width="70" height="29" rx="5" fill="#242427"/><text x="405" y="135">PRISMA</text>
+      <rect x="470" y="116" width="74" height="29" rx="5" fill="#242427"/><text x="482" y="135">TYPEORM</text>
+    </g>
+    <circle class="live" cx="536" cy="35" r="5" fill="#2FE36D"/>
+  </g>
+  <g transform="translate(610 235)">
+    <rect width="570" height="195" rx="13" fill="#111113" stroke="#E10600"/>
+    <rect width="9" height="195" rx="4" fill="#E10600"/>
+    <text x="28" y="35" fill="#FFDD00" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="800" letter-spacing="3">OPS / 04</text>
+    <text x="28" y="70" fill="#FFFFFF" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="23" font-weight="900">PIT WALL</text>
+    <text x="28" y="94" fill="#77777E" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="2">CLOUD AND DELIVERY</text>
+    <g font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">
+      <rect x="28" y="116" width="54" height="29" rx="5" fill="#E10600"/><text x="43" y="135">AWS</text>
+      <rect x="90" y="116" width="76" height="29" rx="5" fill="#242427"/><text x="103" y="135">DOCKER</text>
+      <rect x="174" y="116" width="126" height="29" rx="5" fill="#242427"/><text x="187" y="135">GITHUB ACTIONS</text>
+      <rect x="308" y="116" width="66" height="29" rx="5" fill="#242427"/><text x="321" y="135">NGINX</text>
+      <rect x="382" y="116" width="62" height="29" rx="5" fill="#242427"/><text x="396" y="135">LINUX</text>
+      <rect x="452" y="116" width="76" height="29" rx="5" fill="#242427"/><text x="465" y="135">VERCEL</text>
+    </g>
+    <circle class="live" cx="536" cy="35" r="5" fill="#2FE36D"/>
+  </g>
+</svg>
