@@ -119,16 +119,16 @@
 
 <div align="center">
   <a href="https://github.com/wave03F/Condofinder">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=wave03F&repo=Condofinder&bg_color=111111&title_color=FFDD00&text_color=F5F5F5&icon_color=E10600&border_color=E10600" alt="Condo Finder repository" />
+    <img width="48%" src="./assets/project-condofinder.svg" alt="Condo Finder repository" />
   </a>
   <a href="https://github.com/wave03F/landed-cost-engine">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=wave03F&repo=landed-cost-engine&bg_color=111111&title_color=FFDD00&text_color=F5F5F5&icon_color=E10600&border_color=E10600" alt="Landed Cost Engine repository" />
+    <img width="48%" src="./assets/project-landed-cost.svg" alt="Landed Cost Engine repository" />
   </a>
   <a href="https://github.com/wave03F/BlockPages">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=wave03F&repo=BlockPages&bg_color=111111&title_color=FFDD00&text_color=F5F5F5&icon_color=E10600&border_color=E10600" alt="Block Pages repository" />
+    <img width="48%" src="./assets/project-blockpages.svg" alt="Block Pages repository" />
   </a>
   <a href="https://github.com/wave03F/USE_CASE_KIRO">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=wave03F&repo=USE_CASE_KIRO&bg_color=111111&title_color=FFDD00&text_color=F5F5F5&icon_color=E10600&border_color=E10600" alt="Kiro Use Case Showcase repository" />
+    <img width="48%" src="./assets/project-kiro.svg" alt="Kiro Use Case Showcase repository" />
   </a>
 </div>
 
@@ -137,7 +137,7 @@
 ## `04 / RACE TELEMETRY`
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=wave03F&show_icons=true&rank_icon=github&bg_color=111111&title_color=FFDD00&text_color=F5F5F5&icon_color=E10600&border_color=E10600" alt="Wave03F GitHub statistics" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wave03F&theme=github_dark" alt="Wave03F GitHub statistics" />
   <img width="49%" src="https://streak-stats.demolab.com?user=wave03F&background=111111&border=E10600&stroke=777777&ring=E10600&fire=FFDD00&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFDD00&sideLabels=DDDDDD&dates=777777" alt="Wave03F contribution streak" />
   <br/><br/>
   <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=wave03F&bg_color=111111&color=FFFFFF&line=E10600&point=FFDD00&area=true&area_color=E10600&hide_border=true" alt="Wave03F contribution activity graph" />
