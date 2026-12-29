@@ -1,0 +1,131 @@
+<svg width="1200" height="380" viewBox="0 0 1200 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070707"/>
+      <stop offset="0.58" stop-color="#151515"/>
+      <stop offset="1" stop-color="#090909"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="620" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF1E12"/>
+      <stop offset="1" stop-color="#B00000"/>
+    </linearGradient>
+    <pattern id="carbon" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="14" fill="#FFFFFF" fill-opacity="0.025"/>
+      <rect x="7" width="7" height="14" fill="#000000" fill-opacity="0.08"/>
+    </pattern>
+    <pattern id="checkers" width="52" height="52" patternUnits="userSpaceOnUse">
+      <rect width="26" height="26" fill="#FFFFFF"/>
+      <rect x="26" y="26" width="26" height="26" fill="#FFFFFF"/>
+    </pattern>
+    <clipPath id="redClip">
+      <path d="M0 0H615L500 380H0V0Z"/>
+    </clipPath>
+    <clipPath id="lapCardClip">
+      <rect width="268" height="78" rx="10"/>
+    </clipPath>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <style>
+    .track-flow { stroke-dasharray: 20 12; animation: trackFlow 1.8s linear infinite; }
+    .speed-line { animation: speedLine 2.8s ease-in-out infinite; }
+    .speed-line.delay-1 { animation-delay: -0.9s; }
+    .speed-line.delay-2 { animation-delay: -1.8s; }
+    .checker-drift { animation: checkerDrift 4s linear infinite; }
+    .status-pulse { transform-box: fill-box; transform-origin: center; animation: statusPulse 1.7s ease-in-out infinite; }
+    .number-pulse { animation: numberPulse 3s ease-in-out infinite; }
+    .scanner { animation: scanLap 2.6s ease-in-out infinite; }
+    .control-light { animation: controlBlink 1.2s steps(2, end) infinite; }
+
+    @keyframes trackFlow { to { stroke-dashoffset: -64; } }
+    @keyframes speedLine {
+      0% { opacity: 0; transform: translateX(-80px); }
+      25% { opacity: 0.32; }
+      75% { opacity: 0.12; }
+      100% { opacity: 0; transform: translateX(160px); }
+    }
+    @keyframes checkerDrift { to { transform: translateX(52px); } }
+    @keyframes statusPulse {
+      0%, 100% { opacity: 0.55; transform: scale(0.8); }
+      50% { opacity: 1; transform: scale(1.35); }
+    }
+    @keyframes numberPulse {
+      0%, 100% { opacity: 0.42; }
+      50% { opacity: 0.9; }
+    }
+    @keyframes scanLap {
+      0% { opacity: 0; transform: translateX(-8px); }
+      15% { opacity: 0.35; }
+      85% { opacity: 0.35; }
+      100% { opacity: 0; transform: translateX(274px); }
+    }
+    @keyframes controlBlink {
+      0%, 45% { opacity: 1; }
+      46%, 100% { opacity: 0.35; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .track-flow, .speed-line, .checker-drift, .status-pulse,
+      .number-pulse, .scanner, .control-light { animation: none; }
+    }
+  </style>
+
+  <rect width="1200" height="380" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="24" fill="url(#carbon)"/>
+  <g clip-path="url(#redClip)">
+    <rect width="650" height="380" fill="url(#red)"/>
+    <path d="M-80 325C105 200 190 390 385 235C500 143 535 63 670 27" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="56"/>
+    <path class="track-flow" d="M-80 325C105 200 190 390 385 235C500 143 535 63 670 27" stroke="#FFDD00" stroke-opacity="0.9" stroke-width="4"/>
+  </g>
+
+  <path d="M615 0L500 380" stroke="#FFDD00" stroke-width="6"/>
+  <path d="M632 0L517 380" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+
+  <g opacity="0.075" transform="translate(845 -28) rotate(-10)">
+    <rect class="checker-drift" width="440" height="440" fill="url(#checkers)"/>
+  </g>
+
+  <g stroke="#FFFFFF" stroke-width="2" stroke-linecap="round">
+    <path class="speed-line" d="M580 305H770"/>
+    <path class="speed-line delay-1" d="M710 326H940"/>
+    <path class="speed-line delay-2" d="M845 286H1100"/>
+  </g>
+
+  <g transform="translate(64 52)">
+    <rect width="158" height="30" rx="15" fill="#0A0A0A" fill-opacity="0.88"/>
+    <circle class="control-light" cx="18" cy="15" r="5" fill="#FFDD00"/>
+    <text x="32" y="20" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2">RACE CONTROL</text>
+
+    <text x="0" y="148" fill="#FFFFFF" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="72" font-weight="900" letter-spacing="-3" filter="url(#shadow)">WAVE 03F</text>
+    <rect y="170" width="366" height="5" rx="2.5" fill="#FFDD00"/>
+    <text x="0" y="210" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="4">BACKEND · CLOUD · FULL-STACK</text>
+    <text x="0" y="249" fill="#FFFFFF" fill-opacity="0.78" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" letter-spacing="3">ENGINEERED FOR THE FAST LANE</text>
+  </g>
+
+  <g transform="translate(690 54)">
+    <text x="0" y="32" fill="#FFDD00" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="4">DRIVER / DEVELOPER</text>
+    <text x="0" y="94" fill="#FFFFFF" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="45" font-weight="900" letter-spacing="1">WAXEY___</text>
+    <text x="0" y="132" fill="#FFFFFF" fill-opacity="0.62" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" letter-spacing="3">THAILAND · OPEN TO WORK</text>
+
+    <g transform="translate(0 170)">
+      <rect width="268" height="78" rx="10" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <g clip-path="url(#lapCardClip)">
+        <rect class="scanner" x="0" width="5" height="78" fill="#FFDD00"/>
+      </g>
+      <text x="20" y="27" fill="#FFFFFF" fill-opacity="0.55" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="2">CURRENT LAP</text>
+      <text x="20" y="57" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="800">BUILD · TEST · SHIP</text>
+    </g>
+  </g>
+
+  <g transform="translate(1003 62)">
+    <text class="number-pulse" x="0" y="178" fill="none" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="3" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="184" font-style="italic" font-weight="900">03</text>
+    <rect x="18" y="207" width="125" height="7" rx="3.5" fill="#E10600"/>
+    <rect x="18" y="226" width="88" height="7" rx="3.5" fill="#FFDD00"/>
+  </g>
+
+  <g transform="translate(64 340)">
+    <circle class="status-pulse" r="5" fill="#2FE36D"/>
+    <text x="14" y="5" fill="#FFFFFF" fill-opacity="0.72" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">SYSTEMS ONLINE</text>
+  </g>
+</svg>

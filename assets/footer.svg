@@ -1,0 +1,61 @@
+<svg width="1200" height="120" viewBox="0 0 1200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="1200" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080808"/>
+      <stop offset="0.5" stop-color="#171717"/>
+      <stop offset="1" stop-color="#080808"/>
+    </linearGradient>
+    <pattern id="footerChecks" width="30" height="30" patternUnits="userSpaceOnUse">
+      <rect width="15" height="15" fill="#FFFFFF"/>
+      <rect x="15" y="15" width="15" height="15" fill="#FFFFFF"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .footer-checkers { animation: footerDrift 3s linear infinite; }
+    .footer-light { transform-box: fill-box; transform-origin: center; animation: footerPulse 1.7s ease-in-out infinite; }
+    .yellow-flash { animation: yellowFlash 2.4s ease-in-out infinite; }
+    .footer-dash { stroke-dasharray: 24 14; animation: footerDash 1.6s linear infinite; }
+    .footer-speed { animation: footerSpeed 3s ease-in-out infinite; }
+    .footer-speed.delay { animation-delay: -1.4s; }
+
+    @keyframes footerDrift { to { transform: translateX(30px); } }
+    @keyframes footerPulse {
+      0%, 100% { opacity: 0.5; transform: scale(0.75); }
+      50% { opacity: 1; transform: scale(1.35); }
+    }
+    @keyframes yellowFlash {
+      0%, 100% { opacity: 0.75; }
+      50% { opacity: 1; }
+    }
+    @keyframes footerDash { to { stroke-dashoffset: -76; } }
+    @keyframes footerSpeed {
+      0% { opacity: 0; transform: translateX(-100px); }
+      30% { opacity: 0.3; }
+      100% { opacity: 0; transform: translateX(220px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .footer-checkers, .footer-light, .yellow-flash,
+      .footer-dash, .footer-speed { animation: none; }
+    }
+  </style>
+
+  <rect width="1200" height="120" rx="18" fill="url(#footerBg)"/>
+  <rect width="220" height="120" rx="18" fill="#E10600"/>
+  <path class="yellow-flash" d="M220 0H276L238 120H182L220 0Z" fill="#FFDD00"/>
+
+  <g stroke="#FFFFFF" stroke-width="2" stroke-linecap="round">
+    <path class="footer-speed" d="M285 25H470"/>
+    <path class="footer-speed delay" d="M760 95H960"/>
+  </g>
+
+  <g opacity="0.07" transform="translate(950)">
+    <rect class="footer-checkers" width="250" height="120" fill="url(#footerChecks)"/>
+  </g>
+
+  <text x="600" y="53" text-anchor="middle" fill="#FFFFFF" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="25" font-weight="900" letter-spacing="5">SEE YOU ON THE NEXT LAP</text>
+  <text x="600" y="82" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.55" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="4">WAVE03F · BUILT WITH PRECISION</text>
+
+  <path class="footer-dash" d="M410 101H790" stroke="#E10600" stroke-width="3" stroke-linecap="round"/>
+  <circle class="footer-light" cx="1135" cy="60" r="7" fill="#2FE36D"/>
+</svg>
